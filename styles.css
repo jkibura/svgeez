@@ -1,0 +1,76 @@
+:root {
+    --dark-teal: #0e3b43ff;
+    --pine-blue: #357266ff;
+    --ash-grey: #a3bbadff;
+    --olive-bark: #65532fff;
+    --deep-walnut: #312509ff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Luckiest Guy', cursive;
+    background-color: var(--ash-grey);
+    color: var(--deep-walnut);
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+    width: 100%;
+    padding: 0 20vw 100px;
+}
+
+.one {
+    background: var(--ash-grey);
+    
+}
+
+.two {
+    background: var(--pine-blue);
+}
+
+.three {
+    background: var(--olive-bark);
+}
+
+.four {
+    background: var(--dark-teal);
+    color: var(--ash-grey);
+}
+
+.five {
+    background: var(--deep-walnut);
+    color: var(--ash-grey);
+}
+
+.spacer {
+    aspect-ratio: 960/600;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+}
+
+.space1 {
+    background-image: url('images/svg4.svg');
+}
+
+.space2 {
+    background-image: url('images2/space2.svg');
+}
+
+.space3 {
+    background-image: url('images2/space3.svg');
+}
+
+.space4 {
+    background-image: url('images2/space4.svg');
+}
